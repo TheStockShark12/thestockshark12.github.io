@@ -1,9 +1,6 @@
 # thestockshark12.github.io
 # StockShark
 
-  Independent trader building personal trading automation and research tools
-  for US equity markets.
-
   ## Focus
 
   - **Momentum trading** — daily scanner for US common stocks, watchlist
@@ -15,15 +12,12 @@
 
   ## Current project — Momentum Dashboard
 
-  A personal momentum trading dashboard built on top of an existing daily
+  A momentum trading dashboard built on top of an existing daily
   scanner. Displays each day's momentum and base-breakout candidates in a
   sortable browser, lets me flag tickers to a persistent watchlist, shows
   live charts and Benzinga press releases for each flagged symbol, and
   fires Discord price alerts from a background worker.
 
-  The dashboard is single-user, runs locally on my trading workstation, and
-  is accessed from my own devices via Tailscale — it is not a public or
-  commercial product.
 
   ### Stack
 
